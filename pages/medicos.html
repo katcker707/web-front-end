@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Médicos - Clínica</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Gestión de Médicos</h1>
+        <nav>
+            <a href="clientes.html">Clientes</a> |
+            <a href="medicos.html">Médicos</a> |
+            <a href="citas.html">Citas</a> |
+            <a href="../index.html">Salir</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="medicosSection">
+            <h2>Listado de Médicos</h2>
+            <button onclick="agregarMedico()">Agregar Médico</button>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Especialidad</th>
+                        <th>Teléfono</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Dr. Carlos Ruiz</td>
+                        <td>Cardiología</td>
+                        <td>+591 70111222</td>
+                        <td>
+                            <button onclick="editarMedico(1)">Editar</button>
+                            <button onclick="eliminarMedico(1)">Eliminar</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Dra. Ana Torres</td>
+                        <td>Pediatría</td>
+                        <td>+591 70333444</td>
+                        <td>
+                            <button onclick="editarMedico(2)">Editar</button>
+                            <button onclick="eliminarMedico(2)">Eliminar</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

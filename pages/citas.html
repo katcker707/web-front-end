@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citas - Clínica</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Gestión de Citas</h1>
+        <nav>
+            <a href="clientes.html">Clientes</a> |
+            <a href="medicos.html">Médicos</a> |
+            <a href="citas.html">Citas</a> |
+            <a href="../index.html">Salir</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="citasSection">
+            <h2>Listado de Citas</h2>
+            <button onclick="agregarCita()">Programar Cita</button>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Cliente</th>
+                        <th>Médico</th>
+                        <th>Fecha</th>
+                        <th>Hora</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Juan Pérez</td>
+                        <td>Dr. Carlos Ruiz</td>
+                        <td>10/09/2025</td>
+                        <td>09:00</td>
+                        <td>
+                            <button onclick="editarCita(1)">Editar</button>
+                            <button onclick="eliminarCita(1)">Cancelar</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>María Gómez</td>
+                        <td>Dra. Ana Torres</td>
+                        <td>10/09/2025</td>
+                        <td>10:00</td>
+                        <td>
+                            <button onclick="editarCita(2)">Editar</button>
+                            <button onclick="eliminarCita(2)">Cancelar</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
